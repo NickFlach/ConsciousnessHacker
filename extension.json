@@ -1,10 +1,10 @@
 {
-  "name": "My extension",
-  "description": "A new Replit Extension",
+  "name": "Consciousness Hacker",
+  "description": "Explore the boundaries of awareness and digital consciousness",
   "icon": "/replit.svg",
   "tools": [
     {
-      "name": "Example tool",
+      "name": "Consciousness Lab",
       "handler": "/tool",
       "icon": "/replit.svg"
     }
